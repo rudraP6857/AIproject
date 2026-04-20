@@ -1,0 +1,8 @@
+flask
+flask-sqlalchemy
+psycopg2-binary
+face_recognition
+opencv-python
+numpy
+python-dotenv
+streamlit>=1.0.0
